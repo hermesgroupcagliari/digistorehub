@@ -1,0 +1,420 @@
+{
+  "lang": "es",
+  "path": "es/",
+  "langLabel": "Español",
+  "meta": {
+    "title": "Digistore Hub | Bróker de créditos de carbono en Dubái: Verra, Gold Standard, CORSIA",
+    "description": "Digistore Hub LLC es un bróker de créditos de carbono con sede en Dubái. Compre y venda créditos Verra VCS, Gold Standard y elegibles para CORSIA con total transparencia de registro.",
+    "ogLocale": "es_ES"
+  },
+  "skip": "Ir al contenido",
+  "nav": {
+    "about": "Nosotros",
+    "credits": "Créditos",
+    "process": "Cómo funciona",
+    "history": "Historia",
+    "faq": "Preguntas",
+    "contact": "Contacto",
+    "cta": "Solicitar cotización",
+    "menu": "Abrir menú",
+    "close": "Cerrar menú",
+    "language": "Idioma"
+  },
+  "hero": {
+    "cta1": "Solicitar cotización",
+    "cta2": "Ver los créditos",
+    "prev": "Diapositiva anterior",
+    "next": "Diapositiva siguiente",
+    "pause": "Pausar presentación",
+    "play": "Reproducir presentación",
+    "goto": "Ir a la diapositiva {n}",
+    "slides": [
+      {
+        "title": "Créditos de carbono, obtenidos y entregados desde Dubái.",
+        "text": "Digistore Hub conecta a compradores y vendedores de créditos de carbono verificados de todos los grandes estándares, con transparencia a nivel de registro desde la primera oferta hasta el retiro final.",
+        "caption": "Soluciones basadas en la naturaleza"
+      },
+      {
+        "title": "Créditos Verra VCS para cada objetivo climático.",
+        "text": "Unidades de Carbono Verificadas de protección forestal, REDD+, energía renovable y proyectos comunitarios, en las añadas y los volúmenes que necesita.",
+        "caption": "Verra VCS"
+      },
+      {
+        "title": "Créditos Gold Standard con un impacto que puede reportar.",
+        "text": "VER de Gold Standard procedentes de proyectos que reducen emisiones y generan beneficios medibles para las comunidades locales y los Objetivos de Desarrollo Sostenible.",
+        "caption": "Gold Standard"
+      },
+      {
+        "title": "Unidades elegibles para CORSIA para aerolíneas y operadores.",
+        "text": "Unidades con etiqueta para la primera fase de CORSIA (2024–2026), con la autorización del país anfitrión que exige el cumplimiento, verificadas lote por lote.",
+        "caption": "Elegibles para CORSIA"
+      },
+      {
+        "title": "Una mesa de operaciones entre Oriente y Occidente.",
+        "text": "Desde Dubái atendemos a clientes de Europa, Asia, América, África y Oriente Medio, en inglés, español y chino.",
+        "caption": "Dubái, Emiratos Árabes Unidos"
+      }
+    ]
+  },
+  "marquee": [
+    "Verra VCS",
+    "Gold Standard",
+    "Elegibles para CORSIA",
+    "REDD+",
+    "Forestación y reforestación",
+    "Solar y eólica",
+    "Cocinas limpias",
+    "Carbono azul",
+    "Metano de vertederos",
+    "Biocarbón",
+    "Operaciones spot y a plazo",
+    "Retiro en su nombre"
+  ],
+  "about": {
+    "title": "Un bróker pensado para un mercado que avanza rápido",
+    "p1": "Digistore Hub LLC es un intermediario en el mercado de créditos de carbono con sede en Dubái. Trabajamos en ambos lados de la operación: ayudamos a empresas, aerolíneas y traders a obtener créditos acordes con sus compromisos climáticos, y ayudamos a desarrolladores de proyectos y titulares de créditos a llegar a compradores serios.",
+    "p2": "No promovemos un único inventario. Para cada solicitud comparamos ofertas de distintos registros y vendedores, revisamos la documentación del proyecto y su estado en el registro, y presentamos las opciones con condiciones claras: estándar, tipo de proyecto, país, añada, volumen, precio y entrega.",
+    "facts": [
+      "Sede en Dubái, Emiratos Árabes Unidos",
+      "Compradores y vendedores en todos los continentes",
+      "Mesa de operaciones en inglés, español y chino",
+      "Operaciones spot y a plazo"
+    ],
+    "imgAlt": "Horizonte del centro de Dubái con el Burj Khalifa"
+  },
+  "why": {
+    "title": "Por qué los clientes trabajan con nosotros",
+    "items": [
+      {
+        "title": "Búsqueda independiente",
+        "text": "Comparamos la oferta de distintos registros y vendedores, para que la propuesta se ajuste a su necesidad y no a nuestro stock."
+      },
+      {
+        "title": "Due diligence documentada",
+        "text": "Revisamos el estado en el registro, la metodología, los informes de verificación y las etiquetas antes de enviarle una oferta."
+      },
+      {
+        "title": "Precios claros",
+        "text": "Cada cotización indica estándar, proyecto, añada, volumen, precio por tonelada y condiciones de entrega."
+      },
+      {
+        "title": "Entrega y retiro",
+        "text": "Transferimos los créditos a su cuenta de registro, o los retiramos en su nombre y le enviamos el registro público del retiro."
+      }
+    ]
+  },
+  "credits": {
+    "title": "Los créditos con los que operamos",
+    "intro": "Estamos especializados en los tres estándares más solicitados y obtenemos créditos de otros programas reconocidos bajo pedido.",
+    "unitLabel": "Unidad",
+    "projectsLabel": "Proyectos habituales",
+    "bestLabel": "Ideal para",
+    "extraLabel": "Conviene saber",
+    "cta": "Consultar lotes disponibles",
+    "other": "También disponibles bajo pedido: American Carbon Registry (ACR), Climate Action Reserve (CAR), Global Carbon Council (GCC), Puro.earth, Plan Vivo y otros programas reconocidos.",
+    "tabs": [
+      {
+        "id": "verra",
+        "tab": "Verra VCS",
+        "title": "Verra, Verified Carbon Standard",
+        "text": "El Programa VCS es el programa de acreditación de gases de efecto invernadero más utilizado del mundo. Cada Unidad de Carbono Verificada representa una tonelada de CO<sub>2</sub>e reducida o eliminada, se emite con un número de serie único y se sigue en el registro público de Verra.",
+        "unit": "VCU, 1 tonelada de CO<sub>2</sub>e",
+        "projects": "REDD+ y conservación forestal, forestación y reforestación, energía renovable, cocinas limpias, agricultura sostenible, carbono azul",
+        "best": "Estrategias corporativas de cero neto y compensación, grandes volúmenes, amplia elección de países y añadas",
+        "extra": "Muchas VCU llevan etiquetas adicionales, como CCB (Clima, Comunidad y Biodiversidad) o la elegibilidad para CORSIA, que indicamos en cada oferta.",
+        "imgAlt": "Vista aérea de un bosque verde y denso"
+      },
+      {
+        "id": "gold",
+        "tab": "Gold Standard",
+        "title": "Gold Standard for the Global Goals",
+        "text": "Fundado en 2003 por WWF y otras ONG internacionales, Gold Standard certifica proyectos que reducen emisiones y generan beneficios medibles para los Objetivos de Desarrollo Sostenible. Sus créditos son Reducciones de Emisiones Verificadas (VER) de Gold Standard.",
+        "unit": "GS VER, 1 tonelada de CO<sub>2</sub>e",
+        "projects": "Cocinas limpias, agua potable segura, energía renovable, eficiencia energética, silvicultura comunitaria",
+        "best": "Marcas que buscan una sólida historia social y de desarrollo detrás de cada tonelada, y reportes ESG detallados",
+        "extra": "Cada proyecto informa de su contribución a al menos tres Objetivos de Desarrollo Sostenible, que puede citar en su comunicación.",
+        "imgAlt": "Paneles solares en un campo verde"
+      },
+      {
+        "id": "corsia",
+        "tab": "Elegibles para CORSIA",
+        "title": "Unidades de emisión elegibles para CORSIA",
+        "text": "CORSIA, el Plan de Compensación y Reducción de Carbono para la Aviación Internacional, fue adoptado por la OACI en 2016. Los operadores aéreos compensan el crecimiento de las emisiones internacionales con unidades de programas aprobados por el Consejo de la OACI, dentro de las fechas elegibles de cada fase.",
+        "unit": "Unidad elegible con etiqueta CORSIA, 1 tonelada de CO<sub>2</sub>e",
+        "projects": "Unidades de programas aprobados como Verra VCS, Gold Standard, ACR, ART TREES, CAR y GCC",
+        "best": "Aerolíneas, operadores aéreos y traders con obligaciones en la primera fase (2024–2026) y siguientes",
+        "extra": "Las unidades de la primera fase necesitan la autorización del país anfitrión (Letter of Authorization) y un ajuste correspondiente. Verificamos esta documentación en cada lote que ofrecemos.",
+        "imgAlt": "Avión de pasajeros volando en un cielo azul despejado"
+      }
+    ]
+  },
+  "types": {
+    "title": "Tipos de proyecto",
+    "intro": "Elija por impacto, geografía o presupuesto. Nosotros encontramos los proyectos adecuados.",
+    "items": [
+      {
+        "icon": "tree",
+        "title": "Bosques y REDD+",
+        "text": "Protección de bosques en pie frente a la deforestación y la degradación."
+      },
+      {
+        "icon": "sprout",
+        "title": "Forestación y reforestación",
+        "text": "Plantación y restauración de bosques que eliminan CO<sub>2</sub> de la atmósfera."
+      },
+      {
+        "icon": "sun",
+        "title": "Energía renovable",
+        "text": "Proyectos solares, eólicos, hidroeléctricos y de biomasa que sustituyen la energía fósil."
+      },
+      {
+        "icon": "flame",
+        "title": "Cocinas limpias y agua potable",
+        "text": "Tecnologías domésticas que reducen el consumo de combustible y mejoran la salud."
+      },
+      {
+        "icon": "wave",
+        "title": "Carbono azul",
+        "text": "Conservación y restauración de manglares y humedales costeros."
+      },
+      {
+        "icon": "drop",
+        "title": "Metano y residuos",
+        "text": "Captura de gas de vertedero, biogás y reducción del metano agrícola."
+      },
+      {
+        "icon": "cube",
+        "title": "Remociones de carbono",
+        "text": "Biocarbón y otras soluciones de remoción duraderas."
+      },
+      {
+        "icon": "gauge",
+        "title": "Eficiencia energética",
+        "text": "Mejoras de eficiencia en la industria y en las comunidades."
+      }
+    ]
+  },
+  "process": {
+    "title": "Cómo funciona una operación",
+    "intro": "Cinco pasos desde su primer mensaje hasta el registro de retiro en su informe de sostenibilidad.",
+    "steps": [
+      {
+        "title": "Cuéntenos qué necesita",
+        "text": "Estándar, tipo de proyecto, volumen, añada y presupuesto, o los créditos que quiere vender."
+      },
+      {
+        "title": "Reciba ofertas a medida",
+        "text": "Una selección de lotes con documentación del proyecto y precios indicativos."
+      },
+      {
+        "title": "Acuerde las condiciones",
+        "text": "Controles KYC y un contrato de compraventa con precio, volumen y fecha de entrega."
+      },
+      {
+        "title": "Pago y transferencia",
+        "text": "Los créditos se entregan en su cuenta de registro o se reservan para el retiro."
+      },
+      {
+        "title": "Retiro y reporte",
+        "text": "Retiramos los créditos a su nombre y le enviamos el registro público."
+      }
+    ]
+  },
+  "history": {
+    "title": "Breve historia de los mercados de carbono",
+    "intro": "Los créditos de carbono nacieron de tres décadas de política climática internacional. Estos son los hitos que dieron forma al mercado en el que operamos hoy.",
+    "items": [
+      {
+        "year": "1992",
+        "title": "La Cumbre de la Tierra de Río",
+        "text": "Los países adoptan la Convención Marco de las Naciones Unidas sobre el Cambio Climático, base de todos los acuerdos climáticos posteriores."
+      },
+      {
+        "year": "1997",
+        "title": "El Protocolo de Kioto",
+        "text": "Objetivos vinculantes para los países industrializados y los primeros mecanismos de mercado de carbono, incluido el Mecanismo de Desarrollo Limpio."
+      },
+      {
+        "year": "2003",
+        "title": "Nace Gold Standard",
+        "text": "WWF y otras ONG crean Gold Standard para certificar proyectos con beneficios reales de desarrollo sostenible."
+      },
+      {
+        "year": "2005",
+        "title": "Kioto entra en vigor y arranca el RCDE UE",
+        "text": "El Protocolo de Kioto entra en vigor y comienza el Régimen de Comercio de Derechos de Emisión de la UE, el primer gran mercado de carbono."
+      },
+      {
+        "year": "2007",
+        "title": "Se lanza el VCS",
+        "text": "El Voluntary Carbon Standard, hoy el Verified Carbon Standard gestionado por Verra, fija una referencia global para los créditos voluntarios."
+      },
+      {
+        "year": "2015",
+        "title": "El Acuerdo de París",
+        "text": "Casi todos los países se comprometen con la acción climática. El Artículo 6 abre la vía a la cooperación internacional mediante mercados de carbono."
+      },
+      {
+        "year": "2016",
+        "title": "Se adopta CORSIA",
+        "text": "La OACI adopta CORSIA, la primera medida global de mercado para todo un sector: la aviación internacional."
+      },
+      {
+        "year": "2021",
+        "title": "Piloto de CORSIA y reglas de Glasgow",
+        "text": "Comienza la fase piloto de CORSIA y la COP26 de Glasgow acuerda las reglas del Artículo 6."
+      },
+      {
+        "year": "2023",
+        "title": "La COP28 en Dubái",
+        "text": "Los Emiratos Árabes Unidos acogen la COP28 en Dubái, y el Integrity Council for the Voluntary Carbon Market publica sus Principios Básicos de Carbono."
+      },
+      {
+        "year": "2024",
+        "title": "Primera fase de CORSIA",
+        "text": "Arranca la fase 2024–2026 con reglas de elegibilidad más estrictas, y la COP29 acuerda los estándares del Mecanismo de Acreditación del Acuerdo de París."
+      },
+      {
+        "year": "Hoy",
+        "title": "Digistore Hub",
+        "text": "Desde Dubái conectamos a compradores y vendedores en un mercado cada vez más regulado, transparente y global."
+      }
+    ]
+  },
+  "clients": {
+    "title": "Con quién trabajamos",
+    "items": [
+      {
+        "title": "Empresas",
+        "text": "Créditos para objetivos de cero neto, productos carbono neutrales e informes ESG."
+      },
+      {
+        "title": "Aerolíneas y operadores aéreos",
+        "text": "Unidades elegibles para CORSIA para cada periodo de cumplimiento."
+      },
+      {
+        "title": "Traders y revendedores",
+        "text": "Lotes por volumen, contratos a plazo y liquidación fiable."
+      },
+      {
+        "title": "Desarrolladores y titulares",
+        "text": "Acceso a compradores para créditos emitidos y futuros."
+      }
+    ]
+  },
+  "cta": {
+    "title": "¿Busca un lote concreto?",
+    "text": "Envíenos el estándar, el volumen y la añada. Le responderemos con las ofertas que encajan.",
+    "button": "Solicitar cotización"
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "q": "¿Qué es un crédito de carbono?",
+        "a": "Un crédito de carbono es un certificado que representa una tonelada de dióxido de carbono equivalente (tCO<sub>2</sub>e) reducida o eliminada de la atmósfera por un proyecto certificado. Se emite con un número de serie único en un registro público, de modo que puede seguirse y retirarse una sola vez."
+      },
+      {
+        "q": "¿Qué diferencia hay entre Verra y Gold Standard?",
+        "a": "Ambos son estándares independientes. El VCS de Verra es el mayor programa por volumen y abarca una amplia variedad de tipos de proyecto. Gold Standard exige que los proyectos demuestren su contribución a los Objetivos de Desarrollo Sostenible, por lo que es muy elegido para proyectos con fuertes beneficios comunitarios."
+      },
+      {
+        "q": "¿Qué créditos pueden usar las aerolíneas para CORSIA?",
+        "a": "Solo unidades de programas aprobados por el Consejo de la OACI, de fechas elegibles, con la autorización del país anfitrión requerida y la etiqueta CORSIA en el registro. Verificamos estos requisitos en cada lote que ofrecemos."
+      },
+      {
+        "q": "¿Hay un volumen mínimo?",
+        "a": "Indíquenos el volumen que necesita: gestionamos tanto lotes pequeños como grandes volúmenes plurianuales. El precio depende del estándar, el tipo de proyecto, la añada y la cantidad."
+      },
+      {
+        "q": "¿Cómo se entregan los créditos?",
+        "a": "Transferimos los créditos a su cuenta en el registro correspondiente. Si no tiene cuenta, los retiramos en su nombre y le enviamos el registro público del retiro."
+      },
+      {
+        "q": "¿Cómo se fija el precio?",
+        "a": "El precio por tonelada depende del estándar, el tipo de proyecto, el país, la añada, etiquetas como CCB o CORSIA y el volumen. Nuestras cotizaciones incluyen todos estos datos."
+      },
+      {
+        "q": "¿Puedo vender créditos a través de Digistore Hub?",
+        "a": "Sí. Si es desarrollador de proyectos o tiene créditos emitidos, envíenos el ID del proyecto, el volumen y la añada. Evaluamos el lote y lo presentamos a nuestra red de compradores."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Solicitar cotización",
+    "intro": "Cuéntenos qué necesita. Un miembro de nuestra mesa de operaciones le contactará con una oferta a medida.",
+    "emailLabel": "Correo electrónico",
+    "phoneLabel": "Teléfono y WhatsApp",
+    "locationLabel": "Oficina",
+    "location": "Dubái, Emiratos Árabes Unidos",
+    "hoursLabel": "Horario de la mesa de operaciones",
+    "hours": "De lunes a viernes, de 9:00 a 18:00 (hora estándar del Golfo, UTC+4)",
+    "form": {
+      "intentLabel": "Quiero",
+      "intents": {
+        "buy": "Comprar créditos",
+        "sell": "Vender créditos",
+        "retire": "Retirar créditos",
+        "partnership": "Colaborar con ustedes"
+      },
+      "name": "Nombre y apellidos",
+      "company": "Empresa",
+      "email": "Correo electrónico",
+      "phone": "Teléfono o WhatsApp",
+      "country": "País",
+      "standardsLabel": "Estándares",
+      "standards": {
+        "verra": "Verra VCS",
+        "gold_standard": "Gold Standard",
+        "corsia": "Elegibles para CORSIA",
+        "other": "Otro"
+      },
+      "projectType": "Tipo de proyecto",
+      "projectTypes": {
+        "any": "Sin preferencia",
+        "nature": "Bosques, REDD+ y reforestación",
+        "renewables": "Energía renovable",
+        "cookstoves": "Cocinas limpias y agua potable",
+        "blue_carbon": "Carbono azul",
+        "methane": "Metano y residuos",
+        "removals": "Remociones de carbono",
+        "other": "Otro"
+      },
+      "volume": "Volumen (tCO2e)",
+      "volumePh": "p. ej. 25.000",
+      "vintage": "Añada",
+      "vintagePh": "p. ej. 2021–2024",
+      "message": "Mensaje",
+      "messagePh": "Presupuesto, fecha de entrega, países preferidos o el ID del proyecto de los créditos que desea vender",
+      "required": "obligatorio",
+      "consent": "Acepto que Digistore Hub LLC trate mis datos para responder a esta solicitud, según se describe en el",
+      "consentLink": "aviso de privacidad",
+      "submit": "Enviar solicitud",
+      "sending": "Enviando…",
+      "success": "Solicitud enviada. Nuestra mesa de operaciones le contactará en",
+      "error": "Su solicitud no se ha enviado. Compruebe su conexión e inténtelo de nuevo, o escríbanos a",
+      "errName": "Escriba su nombre y apellidos.",
+      "errEmail": "Escriba una dirección de correo válida.",
+      "errConsent": "Acepte el aviso de privacidad para enviar su solicitud.",
+      "errTooFast": "Tómese un momento para completar el formulario antes de enviarlo."
+    }
+  },
+  "footer": {
+    "tagline": "Bróker de créditos de carbono desde Dubái para el mundo.",
+    "rights": "Todos los derechos reservados.",
+    "disclaimer": "Digistore Hub LLC actúa como intermediario en la compraventa de créditos de carbono. La información de este sitio web es general y no constituye asesoramiento financiero ni de inversión. Los nombres de estándares y programas pertenecen a sus respectivos titulares.",
+    "privacy": "Aviso de privacidad",
+    "photos": "Fotos: Unsplash"
+  },
+  "privacy": {
+    "title": "Aviso de privacidad",
+    "close": "Cerrar",
+    "body": [
+      "Digistore Hub LLC, Dubái, Emiratos Árabes Unidos, es responsable de los datos personales que envía a través de este sitio web.",
+      "Recogemos los datos que introduce en el formulario de contacto (nombre, empresa, correo, teléfono, país y detalles de su solicitud) únicamente para responderle y preparar ofertas. La base legal es su consentimiento y las medidas que nos solicita antes de un posible contrato.",
+      "Los datos se guardan en los servidores seguros de nuestro proveedor tecnológico en la Unión Europea (Fráncfort). No vendemos sus datos y solo los compartimos con los socios necesarios para tramitar su solicitud.",
+      "Conservamos sus datos el tiempo necesario para gestionar su solicitud y el posible contrato, y después los eliminamos. Puede solicitar el acceso, la rectificación o la supresión de sus datos, o retirar su consentimiento, escribiendo al correo indicado abajo.",
+      "Este aviso sigue la normativa de protección de datos aplicable, incluida la Ley de Protección de Datos Personales de los EAU y, cuando corresponda, el Reglamento General de Protección de Datos de la UE."
+    ]
+  }
+}
