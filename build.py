@@ -484,6 +484,7 @@ def head(t, lang, path, css):
   <meta property="og:image" content="{unsplash(HERO[0]["photo"], 1200)}&h=630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0F2E2A">
+  <meta name="msvalidate.01" content="E2E8974AAF2AB3C93FF313C2E1F2054A">
   <link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
   <link rel="preload" href="{root}assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
