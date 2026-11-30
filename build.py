@@ -191,7 +191,7 @@ def about(t):
       </div>
       <div class="about__media">
         <div class="photo photo--tall lazy-bg" role="img" aria-label="{esc(a["imgAlt"])}" data-photo-bg="{PHOTOS["about"]}" data-w="1200" style="--fallback:{FALLBACKS[4]};background-image:var(--img, var(--fallback));background-size:cover;background-position:center"></div>
-        <p class="about__stamp">Digistore Hub LLC<small>{esc(t["contact"]["location"])}</small></p>
+        <p class="about__stamp">DIGISTORE Hub FZ-LLC<small>{esc(t["about"]["stamp"])}</small></p>
       </div>
     </div>
     <div class="why">
@@ -428,9 +428,10 @@ def footer(t, lang, path):
       <div><p class="footer__col-title">{esc(n["language"])}</p><ul class="footer__nav">{langs}</ul></div>
     </div>
     <div class="footer__legal">
+      <p>DIGISTORE Hub FZ-LLC. {esc(f["licence"])}.</p>
       <p>{esc(f["disclaimer"])}</p>
       <div class="footer__row">
-        <span>© <span id="year">2026</span> Digistore Hub LLC. {esc(f["rights"])}</span>
+        <span>© <span id="year">2026</span> DIGISTORE Hub FZ-LLC. {esc(f["rights"])}</span>
         <button type="button" class="link-btn" data-open-privacy>{esc(f["privacy"])}</button>
         <span>{esc(f["photos"])}</span>
       </div>
@@ -453,12 +454,13 @@ def head(t, lang, path, css):
     ld = {
         "@context": "https://schema.org",
         "@type": "Organization",
-        "name": "Digistore Hub LLC",
+        "name": "DIGISTORE Hub FZ-LLC",
+        "alternateName": "Digistore Hub",
         "url": CONFIG["domain"] + "/",
         "logo": CONFIG["domain"] + "/favicon.svg",
         "email": CONFIG["email"],
         "description": m["description"],
-        "address": {"@type": "PostalAddress", "addressLocality": "Dubai", "addressCountry": "AE"},
+        "address": {"@type": "PostalAddress", "streetAddress": "VUPR0439, Compass Building, Al Hulaila Industrial Zone-FZ", "addressLocality": "Ras Al Khaimah", "addressCountry": "AE"},
         "areaServed": "Worldwide",
         "knowsLanguage": ["en", "es", "zh"],
     }

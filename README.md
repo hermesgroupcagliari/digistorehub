@@ -1,4 +1,4 @@
-# digistorehub.app — sito Digistore Hub LLC
+# digistorehub.app — sito DIGISTORE Hub FZ-LLC
 
 Sito statico in 3 lingue (inglese `/`, spagnolo `/es/`, cinese `/zh/`) con form contatti salvato su Supabase.
 

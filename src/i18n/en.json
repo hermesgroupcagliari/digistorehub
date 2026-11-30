@@ -3,8 +3,8 @@
   "path": "",
   "langLabel": "English",
   "meta": {
-    "title": "Digistore Hub | Carbon credit brokerage in Dubai: Verra, Gold Standard, CORSIA",
-    "description": "Digistore Hub LLC is a Dubai-based carbon credit broker. Buy and sell Verra VCS, Gold Standard and CORSIA-eligible credits with full registry transparency.",
+    "title": "Digistore Hub | Carbon credit brokerage in the UAE: Verra, Gold Standard, CORSIA",
+    "description": "DIGISTORE Hub FZ-LLC is a carbon credit broker based in the United Arab Emirates. Buy and sell Verra VCS, Gold Standard and CORSIA-eligible credits with full registry transparency.",
     "ogLocale": "en_US"
   },
   "skip": "Skip to content",
@@ -30,7 +30,7 @@
     "goto": "Go to slide {n}",
     "slides": [
       {
-        "title": "Carbon credits, sourced and delivered from Dubai.",
+        "title": "Carbon credits, sourced and delivered from the UAE.",
         "text": "Digistore Hub connects buyers and sellers of verified carbon credits across every major standard, with registry-level transparency from the first offer to the final retirement.",
         "caption": "Nature-based solutions"
       },
@@ -51,8 +51,8 @@
       },
       {
         "title": "A trading desk between East and West.",
-        "text": "From Dubai we serve clients in Europe, Asia, the Americas, Africa and the Middle East, in English, Spanish and Chinese.",
-        "caption": "Dubai, United Arab Emirates"
+        "text": "From the United Arab Emirates we serve clients in Europe, Asia, the Americas, Africa and the Middle East, in English, Spanish and Chinese.",
+        "caption": "United Arab Emirates"
       }
     ]
   },
@@ -72,15 +72,16 @@
   ],
   "about": {
     "title": "A brokerage built for a fast-moving market",
-    "p1": "Digistore Hub LLC is an intermediary in the carbon credit market, headquartered in Dubai. We work on both sides of the trade: we help companies, airlines and traders source credits that fit their climate commitments, and we help project developers and credit holders reach serious buyers.",
+    "p1": "DIGISTORE Hub FZ-LLC is an intermediary in the carbon credit market, licensed in the Ras Al Khaimah Economic Zone (RAKEZ), United Arab Emirates. We work on both sides of the trade: we help companies, airlines and traders source credits that fit their climate commitments, and we help project developers and credit holders reach serious buyers.",
     "p2": "We don't push a single inventory. For each request we compare offers across registries and sellers, check the project documentation and registry status, and present the options with clear terms: standard, project type, country, vintage, volume, price and delivery.",
     "facts": [
-      "Headquartered in Dubai, United Arab Emirates",
+      "Licensed in the Ras Al Khaimah Economic Zone (RAKEZ), UAE",
       "Buyers and sellers on every continent",
       "Trading desk in English, Spanish and Chinese",
       "Spot and forward transactions"
     ],
-    "imgAlt": "Downtown Dubai skyline with the Burj Khalifa"
+    "imgAlt": "Downtown Dubai skyline with the Burj Khalifa",
+    "stamp": "Ras Al Khaimah, United Arab Emirates"
   },
   "why": {
     "title": "Why clients work with us",
@@ -277,7 +278,7 @@
       {
         "year": "Today",
         "title": "Digistore Hub",
-        "text": "From Dubai we connect buyers and sellers in a market that is becoming more regulated, more transparent and more global."
+        "text": "From the United Arab Emirates we connect buyers and sellers in a market that is becoming more regulated, more transparent and more global."
       }
     ]
   },
@@ -346,7 +347,7 @@
     "emailLabel": "Email",
     "phoneLabel": "Phone and WhatsApp",
     "locationLabel": "Office",
-    "location": "Dubai, United Arab Emirates",
+    "location": "VUPR0439, Compass Building, Al Hulaila Industrial Zone-FZ, Ras Al Khaimah, United Arab Emirates",
     "hoursLabel": "Trading desk hours",
     "hours": "Monday to Friday, 9:00 to 18:00 (Gulf Standard Time, UTC+4)",
     "form": {
@@ -387,7 +388,7 @@
       "message": "Message",
       "messagePh": "Budget, delivery date, countries you prefer, or the project ID of credits you want to sell",
       "required": "required",
-      "consent": "I agree that Digistore Hub LLC processes my data to reply to this request, as described in the",
+      "consent": "I agree that DIGISTORE Hub FZ-LLC processes my data to reply to this request, as described in the",
       "consentLink": "privacy notice",
       "submit": "Send request",
       "sending": "Sending…",
@@ -400,17 +401,18 @@
     }
   },
   "footer": {
-    "tagline": "Carbon credit brokerage from Dubai to the world.",
+    "tagline": "Carbon credit brokerage from the UAE to the world.",
     "rights": "All rights reserved.",
-    "disclaimer": "Digistore Hub LLC acts as an intermediary in the purchase and sale of carbon credits. The information on this website is general and is not financial or investment advice. Names of standards and programmes belong to their respective owners.",
+    "disclaimer": "DIGISTORE Hub FZ-LLC acts as an intermediary in the purchase and sale of carbon credits. The information on this website is general and is not financial or investment advice. Names of standards and programmes belong to their respective owners.",
     "privacy": "Privacy notice",
-    "photos": "Photos: Unsplash"
+    "photos": "Photos: Unsplash",
+    "licence": "Commercial licence no. 5030580, Ras Al Khaimah Economic Zone Authority (RAKEZ)"
   },
   "privacy": {
     "title": "Privacy notice",
     "close": "Close",
     "body": [
-      "Digistore Hub LLC, Dubai, United Arab Emirates, is responsible for the personal data you send through this website.",
+      "DIGISTORE Hub FZ-LLC, Ras Al Khaimah Economic Zone, United Arab Emirates, is responsible for the personal data you send through this website.",
       "We collect the data you enter in the contact form (name, company, email, phone, country and the details of your request) only to reply to you and prepare offers. The legal basis is your consent and the steps you ask us to take before a possible contract.",
       "Data is stored on the secure servers of our technology provider in the European Union (Frankfurt). We do not sell your data and share it only with partners needed to process your request.",
       "We keep your data as long as needed to handle your request and any resulting contract, then delete it. You can ask to access, correct or delete your data, or withdraw your consent, by writing to the email below.",

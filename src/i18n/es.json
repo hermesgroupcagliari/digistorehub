@@ -3,8 +3,8 @@
   "path": "es/",
   "langLabel": "Español",
   "meta": {
-    "title": "Digistore Hub | Bróker de créditos de carbono en Dubái: Verra, Gold Standard, CORSIA",
-    "description": "Digistore Hub LLC es un bróker de créditos de carbono con sede en Dubái. Compre y venda créditos Verra VCS, Gold Standard y elegibles para CORSIA con total transparencia de registro.",
+    "title": "Digistore Hub | Bróker de créditos de carbono en los EAU: Verra, Gold Standard, CORSIA",
+    "description": "DIGISTORE Hub FZ-LLC es un bróker de créditos de carbono con sede en los Emiratos Árabes Unidos. Compre y venda créditos Verra VCS, Gold Standard y elegibles para CORSIA con total transparencia de registro.",
     "ogLocale": "es_ES"
   },
   "skip": "Ir al contenido",
@@ -30,7 +30,7 @@
     "goto": "Ir a la diapositiva {n}",
     "slides": [
       {
-        "title": "Créditos de carbono, obtenidos y entregados desde Dubái.",
+        "title": "Créditos de carbono, obtenidos y entregados desde los Emiratos.",
         "text": "Digistore Hub conecta a compradores y vendedores de créditos de carbono verificados de todos los grandes estándares, con transparencia a nivel de registro desde la primera oferta hasta el retiro final.",
         "caption": "Soluciones basadas en la naturaleza"
       },
@@ -51,8 +51,8 @@
       },
       {
         "title": "Una mesa de operaciones entre Oriente y Occidente.",
-        "text": "Desde Dubái atendemos a clientes de Europa, Asia, América, África y Oriente Medio, en inglés, español y chino.",
-        "caption": "Dubái, Emiratos Árabes Unidos"
+        "text": "Desde los Emiratos Árabes Unidos atendemos a clientes de Europa, Asia, América, África y Oriente Medio, en inglés, español y chino.",
+        "caption": "Emiratos Árabes Unidos"
       }
     ]
   },
@@ -72,15 +72,16 @@
   ],
   "about": {
     "title": "Un bróker pensado para un mercado que avanza rápido",
-    "p1": "Digistore Hub LLC es un intermediario en el mercado de créditos de carbono con sede en Dubái. Trabajamos en ambos lados de la operación: ayudamos a empresas, aerolíneas y traders a obtener créditos acordes con sus compromisos climáticos, y ayudamos a desarrolladores de proyectos y titulares de créditos a llegar a compradores serios.",
+    "p1": "DIGISTORE Hub FZ-LLC es un intermediario en el mercado de créditos de carbono con licencia de la Zona Económica de Ras Al Khaimah (RAKEZ), Emiratos Árabes Unidos. Trabajamos en ambos lados de la operación: ayudamos a empresas, aerolíneas y traders a obtener créditos acordes con sus compromisos climáticos, y ayudamos a desarrolladores de proyectos y titulares de créditos a llegar a compradores serios.",
     "p2": "No promovemos un único inventario. Para cada solicitud comparamos ofertas de distintos registros y vendedores, revisamos la documentación del proyecto y su estado en el registro, y presentamos las opciones con condiciones claras: estándar, tipo de proyecto, país, añada, volumen, precio y entrega.",
     "facts": [
-      "Sede en Dubái, Emiratos Árabes Unidos",
+      "Licencia de la Zona Económica de Ras Al Khaimah (RAKEZ), EAU",
       "Compradores y vendedores en todos los continentes",
       "Mesa de operaciones en inglés, español y chino",
       "Operaciones spot y a plazo"
     ],
-    "imgAlt": "Horizonte del centro de Dubái con el Burj Khalifa"
+    "imgAlt": "Horizonte del centro de Dubái con el Burj Khalifa",
+    "stamp": "Ras Al Khaimah, Emiratos Árabes Unidos"
   },
   "why": {
     "title": "Por qué los clientes trabajan con nosotros",
@@ -277,7 +278,7 @@
       {
         "year": "Hoy",
         "title": "Digistore Hub",
-        "text": "Desde Dubái conectamos a compradores y vendedores en un mercado cada vez más regulado, transparente y global."
+        "text": "Desde los Emiratos Árabes Unidos conectamos a compradores y vendedores en un mercado cada vez más regulado, transparente y global."
       }
     ]
   },
@@ -346,7 +347,7 @@
     "emailLabel": "Correo electrónico",
     "phoneLabel": "Teléfono y WhatsApp",
     "locationLabel": "Oficina",
-    "location": "Dubái, Emiratos Árabes Unidos",
+    "location": "VUPR0439, Compass Building, Al Hulaila Industrial Zone-FZ, Ras Al Khaimah, Emiratos Árabes Unidos",
     "hoursLabel": "Horario de la mesa de operaciones",
     "hours": "De lunes a viernes, de 9:00 a 18:00 (hora estándar del Golfo, UTC+4)",
     "form": {
@@ -387,7 +388,7 @@
       "message": "Mensaje",
       "messagePh": "Presupuesto, fecha de entrega, países preferidos o el ID del proyecto de los créditos que desea vender",
       "required": "obligatorio",
-      "consent": "Acepto que Digistore Hub LLC trate mis datos para responder a esta solicitud, según se describe en el",
+      "consent": "Acepto que DIGISTORE Hub FZ-LLC trate mis datos para responder a esta solicitud, según se describe en el",
       "consentLink": "aviso de privacidad",
       "submit": "Enviar solicitud",
       "sending": "Enviando…",
@@ -400,17 +401,18 @@
     }
   },
   "footer": {
-    "tagline": "Bróker de créditos de carbono desde Dubái para el mundo.",
+    "tagline": "Bróker de créditos de carbono desde los Emiratos Árabes Unidos para el mundo.",
     "rights": "Todos los derechos reservados.",
-    "disclaimer": "Digistore Hub LLC actúa como intermediario en la compraventa de créditos de carbono. La información de este sitio web es general y no constituye asesoramiento financiero ni de inversión. Los nombres de estándares y programas pertenecen a sus respectivos titulares.",
+    "disclaimer": "DIGISTORE Hub FZ-LLC actúa como intermediario en la compraventa de créditos de carbono. La información de este sitio web es general y no constituye asesoramiento financiero ni de inversión. Los nombres de estándares y programas pertenecen a sus respectivos titulares.",
     "privacy": "Aviso de privacidad",
-    "photos": "Fotos: Unsplash"
+    "photos": "Fotos: Unsplash",
+    "licence": "Licencia comercial n.º 5030580, Ras Al Khaimah Economic Zone Authority (RAKEZ)"
   },
   "privacy": {
     "title": "Aviso de privacidad",
     "close": "Cerrar",
     "body": [
-      "Digistore Hub LLC, Dubái, Emiratos Árabes Unidos, es responsable de los datos personales que envía a través de este sitio web.",
+      "DIGISTORE Hub FZ-LLC, Zona Económica de Ras Al Khaimah, Emiratos Árabes Unidos, es responsable de los datos personales que envía a través de este sitio web.",
       "Recogemos los datos que introduce en el formulario de contacto (nombre, empresa, correo, teléfono, país y detalles de su solicitud) únicamente para responderle y preparar ofertas. La base legal es su consentimiento y las medidas que nos solicita antes de un posible contrato.",
       "Los datos se guardan en los servidores seguros de nuestro proveedor tecnológico en la Unión Europea (Fráncfort). No vendemos sus datos y solo los compartimos con los socios necesarios para tramitar su solicitud.",
       "Conservamos sus datos el tiempo necesario para gestionar su solicitud y el posible contrato, y después los eliminamos. Puede solicitar el acceso, la rectificación o la supresión de sus datos, o retirar su consentimiento, escribiendo al correo indicado abajo.",
