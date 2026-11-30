@@ -1,4 +1,4 @@
-/* Digistore Hub — carbon credit brokerage, Dubai */
+/* Digistore Hub — verified carbon credits for buyers worldwide */
 @font-face {
   font-family: "Archivo";
   src: url("{{ROOT}}assets/fonts/archivo-latin-wdth-normal.woff2") format("woff2-variations"),
@@ -122,17 +122,17 @@ html[lang^="zh"] .h-section { letter-spacing: 0; max-width: 16em; line-height: 1
 .brand svg { width: 38px; height: 38px; }
 .brand__name { font-weight: 700; font-stretch: var(--wider); font-size: 1.14rem; letter-spacing: -0.01em; white-space: nowrap; }
 .nav { margin-left: auto; display: flex; align-items: center; gap: 4px; }
-.nav a { text-decoration: none; padding: 8px 12px; border-radius: 999px; font-size: 0.95rem; font-weight: 500; opacity: .92; transition: background-color .2s; }
+.nav a { white-space: nowrap; text-decoration: none; padding: 8px 12px; border-radius: 999px; font-size: 0.95rem; font-weight: 500; opacity: .92; transition: background-color .2s; }
 .nav a:hover { background: rgba(127,127,127,.14); opacity: 1; }
 .lang { display: flex; align-items: center; gap: 2px; padding-left: 14px; margin-left: 6px; border-left: 1px solid currentColor; border-left-color: color-mix(in srgb, currentColor 30%, transparent); }
 .lang a { text-decoration: none; font-size: 0.86rem; font-weight: 600; padding: 6px 8px; border-radius: 6px; opacity: .7; }
 .lang a:hover { opacity: 1; }
 .lang a[aria-current="page"] { opacity: 1; box-shadow: inset 0 -2px 0 var(--gold); border-radius: 0; }
-.header-cta { margin-left: 8px; min-height: 42px; padding: 0 20px; font-size: 0.92rem; }
+.header-cta { white-space: nowrap; margin-left: 8px; min-height: 42px; padding: 0 20px; font-size: 0.92rem; }
 .menu-toggle { display: none; margin-left: auto; width: 44px; height: 44px; border-radius: 999px; background: transparent; border: 1.5px solid currentColor; border-color: color-mix(in srgb, currentColor 40%, transparent); cursor: pointer; align-items: center; justify-content: center; }
 .menu-toggle svg { width: 22px; height: 22px; }
 
-@media (max-width: 1080px) {
+@media (max-width: 1199px) {
   .menu-toggle { display: inline-flex; }
   .nav {
     position: fixed; inset: var(--header-h) 0 auto 0; flex-direction: column; align-items: stretch; gap: 0;
@@ -253,6 +253,15 @@ html[lang^="zh"] .slide-title { font-size: clamp(2.2rem, 1.2rem + 3.8vw, 4.4rem)
 }
 .about__stamp small { display: block; font-weight: 500; font-stretch: 100%; font-size: .85rem; margin-top: 4px; }
 
+/* Offer card (credits available) */
+.offer { background: var(--ink); color: var(--white); border-radius: 14px; padding: clamp(26px, 3.5vw, 40px); }
+.offer__title { font-size: 1.35rem; line-height: 1.2; font-stretch: var(--wide); margin-bottom: 18px; }
+.offer__list { list-style: none; margin: 0; padding: 0; }
+.offer__list li { display: grid; grid-template-columns: minmax(118px, 0.8fr) 1.4fr; gap: 4px 18px; padding: 14px 0; border-top: 1px solid var(--line-dark); }
+.offer__name { font-weight: 700; color: var(--gold-soft); font-stretch: var(--wide); }
+.offer__text { color: rgba(255,255,255,.82); font-size: .96rem; }
+.offer__note { margin: 0 0 24px; padding-top: 14px; border-top: 1px solid var(--line-dark); font-size: .88rem; color: rgba(255,255,255,.62); }
+@media (max-width: 600px) { .offer__list li { grid-template-columns: 1fr; } }
 .why { margin-top: clamp(72px, 10vw, 128px); }
 .why__title { font-size: 1.35rem; font-stretch: var(--wide); font-weight: 700; margin-bottom: 28px; }
 .why__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 32px; }

@@ -3,8 +3,8 @@
   "path": "",
   "langLabel": "English",
   "meta": {
-    "title": "Digistore Hub | Carbon credit brokerage in the UAE: Verra, Gold Standard, CORSIA",
-    "description": "DIGISTORE Hub FZ-LLC is a carbon credit broker based in the United Arab Emirates. Buy and sell Verra VCS, Gold Standard and CORSIA-eligible credits with full registry transparency.",
+    "title": "Digistore Hub | Verified carbon credits for buyers worldwide: Verra, Gold Standard, CORSIA",
+    "description": "Digistore Hub sells Verra VCS, Gold Standard and CORSIA-eligible carbon credits to buyers worldwide, with support from project evaluation to registry retirement.",
     "ogLocale": "en_US"
   },
   "skip": "Skip to content",
@@ -30,8 +30,8 @@
     "goto": "Go to slide {n}",
     "slides": [
       {
-        "title": "Carbon credits, sourced and delivered from the UAE.",
-        "text": "Digistore Hub connects buyers and sellers of verified carbon credits across every major standard, with registry-level transparency from the first offer to the final retirement.",
+        "title": "Verified carbon credits for buyers worldwide.",
+        "text": "Digistore Hub sells Verra, Gold Standard and CORSIA-eligible credits and supports every buyer, from the first question to the final retirement record.",
         "caption": "Nature-based solutions"
       },
       {
@@ -50,9 +50,9 @@
         "caption": "CORSIA eligible"
       },
       {
-        "title": "A trading desk between East and West.",
-        "text": "From the United Arab Emirates we serve clients in Europe, Asia, the Americas, Africa and the Middle East, in English, Spanish and Chinese.",
-        "caption": "United Arab Emirates"
+        "title": "We stay with you at every step.",
+        "text": "Buying credits is more than a transaction: we help you evaluate projects, documents and prices, then take care of contract, transfer and retirement.",
+        "caption": "Buyer support"
       }
     ]
   },
@@ -68,39 +68,58 @@
     "Landfill methane",
     "Biochar",
     "Spot and forward deals",
-    "Retirement on your behalf"
+    "Support from evaluation to retirement"
   ],
   "about": {
-    "title": "A brokerage built for a fast-moving market",
-    "p1": "DIGISTORE Hub FZ-LLC is an intermediary in the carbon credit market, licensed in the Ras Al Khaimah Economic Zone (RAKEZ), United Arab Emirates. We work on both sides of the trade: we help companies, airlines and traders source credits that fit their climate commitments, and we help project developers and credit holders reach serious buyers.",
-    "p2": "We don't push a single inventory. For each request we compare offers across registries and sellers, check the project documentation and registry status, and present the options with clear terms: standard, project type, country, vintage, volume, price and delivery.",
+    "title": "We sell verified carbon credits and help you choose the right ones",
+    "p1": "Digistore Hub supplies carbon credits to companies, airlines and traders around the world. We hold credits across the main standards and work directly with each buyer to find the lots that fit their goals, budget and reporting needs.",
+    "p2": "We stay available throughout the process: we explain the projects, review the documentation with you, compare the options and take care of the contract, the registry transfer and the retirement.",
     "facts": [
-      "Licensed in the Ras Al Khaimah Economic Zone (RAKEZ), UAE",
-      "Buyers and sellers on every continent",
-      "Trading desk in English, Spanish and Chinese",
+      "Verra, Gold Standard and CORSIA credits",
+      "Buyers on every continent",
+      "Support in English, Italian, Spanish and Chinese",
       "Spot and forward transactions"
     ],
-    "imgAlt": "Downtown Dubai skyline with the Burj Khalifa",
-    "stamp": "Ras Al Khaimah, United Arab Emirates"
+    "cardTitle": "Credits available for sale",
+    "cardItems": [
+      {
+        "name": "Verra VCS",
+        "text": "Forest protection, REDD+, renewable energy, cookstoves"
+      },
+      {
+        "name": "Gold Standard",
+        "text": "Cookstoves, clean water, renewable energy"
+      },
+      {
+        "name": "CORSIA eligible",
+        "text": "Units for the 2024–2026 compliance phase"
+      },
+      {
+        "name": "Other standards",
+        "text": "ACR, CAR, GCC, Puro.earth on request"
+      }
+    ],
+    "cardNote": "Volumes, vintages and prices are confirmed in each quote.",
+    "cardCta": "Ask for current lots"
   },
   "why": {
-    "title": "Why clients work with us",
+    "title": "Our support for buyers",
     "items": [
       {
-        "title": "Independent sourcing",
-        "text": "We compare supply across registries and sellers, so the offer fits your brief rather than our stock."
+        "title": "Credits ready to sell",
+        "text": "We hold verified credits across the main standards, for spot delivery or forward agreements."
       },
       {
-        "title": "Documented due diligence",
-        "text": "Registry status, methodology, verification reports and labels are checked before an offer reaches you."
+        "title": "Help evaluating every project",
+        "text": "We walk you through methodology, verification reports and co-benefits, so you know exactly what you are buying."
       },
       {
-        "title": "Clear pricing",
+        "title": "Clear terms",
         "text": "Every quote states standard, project, vintage, volume, price per tonne and delivery terms."
       },
       {
-        "title": "Delivery and retirement",
-        "text": "We transfer credits to your registry account, or retire them on your behalf and send you the public retirement record."
+        "title": "Contract, delivery and retirement",
+        "text": "We handle the agreement, the registry transfer and the retirement, and send you the records for your reports."
       }
     ]
   },
@@ -201,11 +220,11 @@
     "steps": [
       {
         "title": "Tell us what you need",
-        "text": "Standard, project type, volume, vintage and budget, or the credits you want to sell."
+        "text": "Standard, project type, volume, vintage and budget."
       },
       {
-        "title": "Receive matching offers",
-        "text": "A shortlist of lots with project documentation and indicative prices."
+        "title": "Evaluate the options together",
+        "text": "We present available lots with full documentation and help you compare projects, standards and prices."
       },
       {
         "title": "Agree the terms",
@@ -278,7 +297,7 @@
       {
         "year": "Today",
         "title": "Digistore Hub",
-        "text": "From the United Arab Emirates we connect buyers and sellers in a market that is becoming more regulated, more transparent and more global."
+        "text": "We supply verified credits to buyers worldwide, in a market that is becoming more regulated, more transparent and more global."
       }
     ]
   },
@@ -316,6 +335,10 @@
         "a": "A carbon credit is a certificate representing one tonne of carbon dioxide equivalent (tCO<sub>2</sub>e) reduced or removed from the atmosphere by a certified project. It is issued with a unique serial number on a public registry, so it can be tracked and retired only once."
       },
       {
+        "q": "Can you help us choose the right credits?",
+        "a": "Yes, it is part of our service. We discuss your goals, budget and reporting needs, explain the differences between projects and standards, and review the documentation with you before you buy."
+      },
+      {
         "q": "What is the difference between Verra and Gold Standard?",
         "a": "Both are independent standards. Verra's VCS is the largest programme by volume and covers a wide range of project types. Gold Standard requires projects to demonstrate contributions to the Sustainable Development Goals, which makes it popular for projects with strong community benefits."
       },
@@ -343,13 +366,13 @@
   },
   "contact": {
     "title": "Request a quote",
-    "intro": "Tell us what you need. A member of our trading desk will contact you with a tailored offer.",
+    "intro": "Tell us what you need. Our team will reply with the lots available and support you through the evaluation.",
     "emailLabel": "Email",
     "phoneLabel": "Phone and WhatsApp",
-    "locationLabel": "Office",
+    "locationLabel": "Registered office",
     "location": "VUPR0439, Compass Building, Al Hulaila Industrial Zone-FZ, Ras Al Khaimah, United Arab Emirates",
     "hoursLabel": "Trading desk hours",
-    "hours": "Monday to Friday, 9:00 to 18:00 (Gulf Standard Time, UTC+4)",
+    "hours": "Monday to Friday, 9:00 to 18:00 (UTC+4)",
     "form": {
       "intentLabel": "I want to",
       "intents": {
@@ -401,7 +424,7 @@
     }
   },
   "footer": {
-    "tagline": "Carbon credit brokerage from the UAE to the world.",
+    "tagline": "Verified carbon credits for buyers worldwide.",
     "rights": "All rights reserved.",
     "disclaimer": "DIGISTORE Hub FZ-LLC acts as an intermediary in the purchase and sale of carbon credits. The information on this website is general and is not financial or investment advice. Names of standards and programmes belong to their respective owners.",
     "privacy": "Privacy notice",

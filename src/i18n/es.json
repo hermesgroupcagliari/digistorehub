@@ -3,8 +3,8 @@
   "path": "es/",
   "langLabel": "Español",
   "meta": {
-    "title": "Digistore Hub | Bróker de créditos de carbono en los EAU: Verra, Gold Standard, CORSIA",
-    "description": "DIGISTORE Hub FZ-LLC es un bróker de créditos de carbono con sede en los Emiratos Árabes Unidos. Compre y venda créditos Verra VCS, Gold Standard y elegibles para CORSIA con total transparencia de registro.",
+    "title": "Digistore Hub | Créditos de carbono verificados para compradores de todo el mundo: Verra, Gold Standard, CORSIA",
+    "description": "Digistore Hub vende créditos de carbono Verra VCS, Gold Standard y elegibles para CORSIA a compradores de todo el mundo, con apoyo desde la evaluación del proyecto hasta el retiro en el registro.",
     "ogLocale": "es_ES"
   },
   "skip": "Ir al contenido",
@@ -30,8 +30,8 @@
     "goto": "Ir a la diapositiva {n}",
     "slides": [
       {
-        "title": "Créditos de carbono, obtenidos y entregados desde los Emiratos.",
-        "text": "Digistore Hub conecta a compradores y vendedores de créditos de carbono verificados de todos los grandes estándares, con transparencia a nivel de registro desde la primera oferta hasta el retiro final.",
+        "title": "Créditos de carbono verificados para compradores de todo el mundo.",
+        "text": "Digistore Hub vende créditos Verra, Gold Standard y elegibles para CORSIA y acompaña a cada comprador, desde la primera pregunta hasta el registro final del retiro.",
         "caption": "Soluciones basadas en la naturaleza"
       },
       {
@@ -50,9 +50,9 @@
         "caption": "Elegibles para CORSIA"
       },
       {
-        "title": "Una mesa de operaciones entre Oriente y Occidente.",
-        "text": "Desde los Emiratos Árabes Unidos atendemos a clientes de Europa, Asia, América, África y Oriente Medio, en inglés, español y chino.",
-        "caption": "Emiratos Árabes Unidos"
+        "title": "Le acompañamos en cada paso.",
+        "text": "Comprar créditos es más que una transacción: le ayudamos a evaluar proyectos, documentos y precios, y nos ocupamos del contrato, la transferencia y el retiro.",
+        "caption": "Apoyo al comprador"
       }
     ]
   },
@@ -68,39 +68,58 @@
     "Metano de vertederos",
     "Biocarbón",
     "Operaciones spot y a plazo",
-    "Retiro en su nombre"
+    "Apoyo desde la evaluación hasta el retiro"
   ],
   "about": {
-    "title": "Un bróker pensado para un mercado que avanza rápido",
-    "p1": "DIGISTORE Hub FZ-LLC es un intermediario en el mercado de créditos de carbono con licencia de la Zona Económica de Ras Al Khaimah (RAKEZ), Emiratos Árabes Unidos. Trabajamos en ambos lados de la operación: ayudamos a empresas, aerolíneas y traders a obtener créditos acordes con sus compromisos climáticos, y ayudamos a desarrolladores de proyectos y titulares de créditos a llegar a compradores serios.",
-    "p2": "No promovemos un único inventario. Para cada solicitud comparamos ofertas de distintos registros y vendedores, revisamos la documentación del proyecto y su estado en el registro, y presentamos las opciones con condiciones claras: estándar, tipo de proyecto, país, añada, volumen, precio y entrega.",
+    "title": "Vendemos créditos de carbono verificados y le ayudamos a elegir los adecuados",
+    "p1": "Digistore Hub suministra créditos de carbono a empresas, aerolíneas y traders de todo el mundo. Disponemos de créditos de los principales estándares y trabajamos directamente con cada comprador para encontrar los lotes que se ajustan a sus objetivos, presupuesto y necesidades de reporte.",
+    "p2": "Estamos a su disposición durante todo el proceso: le explicamos los proyectos, revisamos la documentación con usted, comparamos las opciones y nos ocupamos del contrato, la transferencia en el registro y el retiro.",
     "facts": [
-      "Licencia de la Zona Económica de Ras Al Khaimah (RAKEZ), EAU",
-      "Compradores y vendedores en todos los continentes",
-      "Mesa de operaciones en inglés, español y chino",
+      "Créditos Verra, Gold Standard y CORSIA",
+      "Compradores en todos los continentes",
+      "Atención en inglés, italiano, español y chino",
       "Operaciones spot y a plazo"
     ],
-    "imgAlt": "Horizonte del centro de Dubái con el Burj Khalifa",
-    "stamp": "Ras Al Khaimah, Emiratos Árabes Unidos"
+    "cardTitle": "Créditos disponibles para la venta",
+    "cardItems": [
+      {
+        "name": "Verra VCS",
+        "text": "Protección forestal, REDD+, energía renovable, cocinas limpias"
+      },
+      {
+        "name": "Gold Standard",
+        "text": "Cocinas limpias, agua potable, energía renovable"
+      },
+      {
+        "name": "Elegibles para CORSIA",
+        "text": "Unidades para la fase de cumplimiento 2024–2026"
+      },
+      {
+        "name": "Otros estándares",
+        "text": "ACR, CAR, GCC, Puro.earth bajo pedido"
+      }
+    ],
+    "cardNote": "Los volúmenes, añadas y precios se confirman en cada cotización.",
+    "cardCta": "Consultar lotes disponibles"
   },
   "why": {
-    "title": "Por qué los clientes trabajan con nosotros",
+    "title": "Nuestro apoyo a los compradores",
     "items": [
       {
-        "title": "Búsqueda independiente",
-        "text": "Comparamos la oferta de distintos registros y vendedores, para que la propuesta se ajuste a su necesidad y no a nuestro stock."
+        "title": "Créditos listos para la venta",
+        "text": "Disponemos de créditos verificados de los principales estándares, para entrega spot o acuerdos a plazo."
       },
       {
-        "title": "Due diligence documentada",
-        "text": "Revisamos el estado en el registro, la metodología, los informes de verificación y las etiquetas antes de enviarle una oferta."
+        "title": "Ayuda para evaluar cada proyecto",
+        "text": "Le explicamos la metodología, los informes de verificación y los cobeneficios, para que sepa exactamente qué compra."
       },
       {
-        "title": "Precios claros",
+        "title": "Condiciones claras",
         "text": "Cada cotización indica estándar, proyecto, añada, volumen, precio por tonelada y condiciones de entrega."
       },
       {
-        "title": "Entrega y retiro",
-        "text": "Transferimos los créditos a su cuenta de registro, o los retiramos en su nombre y le enviamos el registro público del retiro."
+        "title": "Contrato, entrega y retiro",
+        "text": "Nos ocupamos del contrato, la transferencia en el registro y el retiro, y le enviamos los registros para sus informes."
       }
     ]
   },
@@ -201,11 +220,11 @@
     "steps": [
       {
         "title": "Cuéntenos qué necesita",
-        "text": "Estándar, tipo de proyecto, volumen, añada y presupuesto, o los créditos que quiere vender."
+        "text": "Estándar, tipo de proyecto, volumen, añada y presupuesto."
       },
       {
-        "title": "Reciba ofertas a medida",
-        "text": "Una selección de lotes con documentación del proyecto y precios indicativos."
+        "title": "Evaluemos juntos las opciones",
+        "text": "Le presentamos los lotes disponibles con toda la documentación y le ayudamos a comparar proyectos, estándares y precios."
       },
       {
         "title": "Acuerde las condiciones",
@@ -278,7 +297,7 @@
       {
         "year": "Hoy",
         "title": "Digistore Hub",
-        "text": "Desde los Emiratos Árabes Unidos conectamos a compradores y vendedores en un mercado cada vez más regulado, transparente y global."
+        "text": "Suministramos créditos verificados a compradores de todo el mundo, en un mercado cada vez más regulado, transparente y global."
       }
     ]
   },
@@ -316,6 +335,10 @@
         "a": "Un crédito de carbono es un certificado que representa una tonelada de dióxido de carbono equivalente (tCO<sub>2</sub>e) reducida o eliminada de la atmósfera por un proyecto certificado. Se emite con un número de serie único en un registro público, de modo que puede seguirse y retirarse una sola vez."
       },
       {
+        "q": "¿Pueden ayudarnos a elegir los créditos adecuados?",
+        "a": "Sí, forma parte de nuestro servicio. Analizamos sus objetivos, presupuesto y necesidades de reporte, le explicamos las diferencias entre proyectos y estándares y revisamos la documentación con usted antes de la compra."
+      },
+      {
         "q": "¿Qué diferencia hay entre Verra y Gold Standard?",
         "a": "Ambos son estándares independientes. El VCS de Verra es el mayor programa por volumen y abarca una amplia variedad de tipos de proyecto. Gold Standard exige que los proyectos demuestren su contribución a los Objetivos de Desarrollo Sostenible, por lo que es muy elegido para proyectos con fuertes beneficios comunitarios."
       },
@@ -343,13 +366,13 @@
   },
   "contact": {
     "title": "Solicitar cotización",
-    "intro": "Cuéntenos qué necesita. Un miembro de nuestra mesa de operaciones le contactará con una oferta a medida.",
+    "intro": "Cuéntenos qué necesita. Nuestro equipo le responderá con los lotes disponibles y le acompañará durante la evaluación.",
     "emailLabel": "Correo electrónico",
     "phoneLabel": "Teléfono y WhatsApp",
-    "locationLabel": "Oficina",
+    "locationLabel": "Domicilio social",
     "location": "VUPR0439, Compass Building, Al Hulaila Industrial Zone-FZ, Ras Al Khaimah, Emiratos Árabes Unidos",
     "hoursLabel": "Horario de la mesa de operaciones",
-    "hours": "De lunes a viernes, de 9:00 a 18:00 (hora estándar del Golfo, UTC+4)",
+    "hours": "De lunes a viernes, de 9:00 a 18:00 (UTC+4)",
     "form": {
       "intentLabel": "Quiero",
       "intents": {
@@ -401,7 +424,7 @@
     }
   },
   "footer": {
-    "tagline": "Bróker de créditos de carbono desde los Emiratos Árabes Unidos para el mundo.",
+    "tagline": "Créditos de carbono verificados para compradores de todo el mundo.",
     "rights": "Todos los derechos reservados.",
     "disclaimer": "DIGISTORE Hub FZ-LLC actúa como intermediario en la compraventa de créditos de carbono. La información de este sitio web es general y no constituye asesoramiento financiero ni de inversión. Los nombres de estándares y programas pertenecen a sus respectivos titulares.",
     "privacy": "Aviso de privacidad",

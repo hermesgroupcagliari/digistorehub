@@ -1,12 +1,13 @@
 # digistorehub.app — sito DIGISTORE Hub FZ-LLC
 
-Sito statico in 3 lingue (inglese `/`, spagnolo `/es/`, cinese `/zh/`) con form contatti salvato su Supabase.
+Sito statico in 4 lingue (inglese `/`, italiano `/it/`, spagnolo `/es/`, cinese `/zh/`) con form contatti salvato su Supabase.
 
 ## Struttura
 
 ```
 docs/            ← il sito pubblicato da GitHub Pages (generato da build.py)
   index.html     inglese
+  it/index.html  italiano
   es/index.html  spagnolo
   zh/index.html  cinese
   assets/fonts/  font Archivo (self-hosted, niente Google Fonts → ok anche in Cina e GDPR)
@@ -20,7 +21,7 @@ build.py         rigenera docs/ dai sorgenti
 
 ## Modificare testi, telefono, WhatsApp
 
-1. Testi: modifica `src/i18n/en.json`, `es.json`, `zh.json` (stessa struttura in tutti e tre).
+1. Testi: modifica `src/i18n/en.json`, `it.json`, `es.json`, `zh.json` (stessa struttura in tutti e quattro).
 2. Telefono / WhatsApp / email: in cima a `build.py`, blocco `CONFIG` (`phone` e `whatsapp` vuoti = non mostrati).
 3. Rigenera: `python3 build.py` → aggiorna `docs/`, poi commit e push: GitHub Pages pubblica da solo.
 

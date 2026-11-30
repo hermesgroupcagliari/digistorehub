@@ -17,9 +17,9 @@ CONFIG = {
     "supabaseUrl": "https://szeooeqyaivdgptmttqf.supabase.co",
     "supabaseKey": "sb_publishable_9tgT_izPSSGQQhYRVbNIDA_6H5QTlMC",  # publishable (public) key
 }
-LANGS = ["en", "es", "zh"]
-HREFLANG = {"en": "en", "es": "es", "zh": "zh-Hans"}
-DB_LANG = {"en": "en", "es": "es", "zh": "zh"}
+LANGS = ["en", "it", "es", "zh"]
+HREFLANG = {"en": "en", "it": "it", "es": "es", "zh": "zh-Hans"}
+DB_LANG = {"en": "en", "it": "it", "es": "es", "zh": "zh"}
 
 # Unsplash photos (Unsplash License: free for commercial use)
 FALLBACKS = [
@@ -34,7 +34,7 @@ HERO = [
     {"photo": "photo-1521480259767-07c6e39fe142", "pos": "center", "origin": "40% 60%"},
     {"photo": "photo-1466611653911-95081537e5b7", "pos": "center 60%", "origin": "70% 50%"},
     {"photo": "photo-1500835556837-99ac94a94552", "pos": "center", "origin": "55% 45%"},
-    {"photo": "photo-1512453979798-5ea266f8880c", "pos": "center 40%", "origin": "50% 30%"},
+    {"photo": "photo-1497435334941-8c899ee9e8e9", "pos": "center", "origin": "50% 50%"},
 ]
 PHOTOS = {
     "about": "photo-1634007626524-f47fa37810a7",
@@ -113,7 +113,8 @@ def header(t, lang, path):
     for l in LANGS:
         d = DATA[l]
         cur = ' aria-current="page"' if l == lang else ""
-        lang_links.append(f'<a href="{rel(path, d["path"])}" hreflang="{HREFLANG[l]}" lang="{HREFLANG[l]}"{cur}>{esc(d["langLabel"])}</a>')
+        code = {"en": "EN", "it": "IT", "es": "ES", "zh": "中文"}[l]
+        lang_links.append(f'<a href="{rel(path, d["path"])}" hreflang="{HREFLANG[l]}" lang="{HREFLANG[l]}" title="{esc(d["langLabel"])}" aria-label="{esc(d["langLabel"])}"{cur}>{code}</a>')
     nav_items = "".join(f'<a href="#{i}">{esc(lbl)}</a>' for i, lbl in links)
     return f'''
 <a class="skip-link" href="#main">{esc(t["skip"])}</a>
@@ -179,6 +180,7 @@ def about(t):
     a, w = t["about"], t["why"]
     facts = "".join(f'<li>{svg(ICONS["check"], sw="2")}<span>{esc(f)}</span></li>' for f in a["facts"])
     why = "".join(f'<div class="why__item"><h3>{esc(i["title"])}</h3><p>{esc(i["text"])}</p></div>' for i in w["items"])
+    offer = "".join(f'<li><span class="offer__name">{esc(i["name"])}</span><span class="offer__text">{esc(i["text"])}</span></li>' for i in a["cardItems"])
     return f'''
 <section class="section about" id="about">
   <div class="container">
@@ -189,10 +191,12 @@ def about(t):
         <p>{esc(a["p2"])}</p>
         <ul class="facts">{facts}</ul>
       </div>
-      <div class="about__media">
-        <div class="photo photo--tall lazy-bg" role="img" aria-label="{esc(a["imgAlt"])}" data-photo-bg="{PHOTOS["about"]}" data-w="1200" style="--fallback:{FALLBACKS[4]};background-image:var(--img, var(--fallback));background-size:cover;background-position:center"></div>
-        <p class="about__stamp">DIGISTORE Hub FZ-LLC<small>{esc(t["about"]["stamp"])}</small></p>
-      </div>
+      <aside class="offer" aria-labelledby="offer-title">
+        <h3 class="offer__title" id="offer-title">{esc(a["cardTitle"])}</h3>
+        <ul class="offer__list">{offer}</ul>
+        <p class="offer__note">{esc(a["cardNote"])}</p>
+        <a class="btn btn--gold" href="#contact">{esc(a["cardCta"])}</a>
+      </aside>
     </div>
     <div class="why">
       <h3 class="why__title">{esc(w["title"])}</h3>
@@ -422,7 +426,7 @@ def footer(t, lang, path):
       <div>
         <a class="brand" href="#top" aria-label="Digistore Hub">{logo_mark()}<span class="brand__name">Digistore Hub</span></a>
         <p class="footer__tagline">{esc(f["tagline"])}</p>
-        <p class="footer__tagline"><a href="mailto:{CONFIG["email"]}">{CONFIG["email"]}</a><br>{esc(t["contact"]["location"])}</p>
+        <p class="footer__tagline"><a href="mailto:{CONFIG["email"]}">{CONFIG["email"]}</a></p>
       </div>
       <div><p class="footer__col-title">Digistore Hub</p><ul class="footer__nav">{navs}</ul></div>
       <div><p class="footer__col-title">{esc(n["language"])}</p><ul class="footer__nav">{langs}</ul></div>
@@ -547,8 +551,8 @@ def build_extras():
 <title>Page not found | Digistore Hub</title><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <style>body{{margin:0;min-height:100vh;display:grid;place-items:center;background:#0F2E2A;color:#F7FAF8;font-family:"Helvetica Neue",Arial,sans-serif;text-align:center;padding:24px}}
 a{{display:inline-block;margin:8px;padding:12px 22px;border-radius:999px;background:#C8A24A;color:#0F2E2A;font-weight:600;text-decoration:none}}h1{{font-size:2rem;margin:0 0 12px}}p{{opacity:.8}}</style></head>
-<body><main><h1>Page not found</h1><p>Página no encontrada · 页面未找到</p>
-<a href="/">English</a><a href="/es/">Español</a><a href="/zh/">中文</a></main></body></html>
+<body><main><h1>Page not found</h1><p>Pagina non trovata · Página no encontrada · 页面未找到</p>
+<a href="/">English</a><a href="/it/">Italiano</a><a href="/es/">Español</a><a href="/zh/">中文</a></main></body></html>
 ''', encoding="utf-8")
 
 if __name__ == "__main__":
